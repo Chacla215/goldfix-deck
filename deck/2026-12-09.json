@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-09",
+  "draft_id": 228455003,
+  "rows": [
+    {
+      "time": "10:00 AM",
+      "event": "Monthly Wholesale TradeOct.--0.7%",
+      "note": "",
+      "hot": false
+    },
+    {
+      "time": "10:00 AM",
+      "event": "Existing Home SalesNov.-3.6M3.8M",
+      "note": "",
+      "hot": false
+    },
+    {
+      "time": "2:00 PM",
+      "event": "Median Fed Funds Rate - 2026---4.1%",
+      "note": "",
+      "hot": false
+    },
+    {
+      "time": "2:00 PM",
+      "event": "Federal Reserve interest rate decision---3.75%-4%",
+      "note": "",
+      "hot": true
+    }
+  ],
+  "calendar_source": {
+    "src": "unknown",
+    "label": "Calendar source unverified; check against MarketWatch"
+  },
+  "sponsor": null
+}
